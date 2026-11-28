@@ -1,1 +1,10 @@
 # PDE3802 - Assessment_2
+
+### WHAT IT IS
+
+### HOW IT WORKS
+
+### EXPECTED OUTPUT
+
+### TROUBLESHOOT
+
