@@ -1,1 +1,19 @@
+# ROS 2 build output 
+build/
+install/
+log/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Editor / OS junk
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Secrets and local settings
 .env
+*.token
+
