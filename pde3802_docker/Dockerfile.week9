@@ -1,0 +1,16 @@
+FROM ros:jazzy-ros-base
+ 
+# Extra ROS packages and tools
+RUN apt-get update && apt-get install -y --no-install-recommends \
+      ros-jazzy-demo-nodes-cpp \
+      ros-jazzy-demo-nodes-py \
+      ros-jazzy-turtlesim \
+      nano less iputils-ping \
+    && rm -rf /var/lib/apt/lists/*
+ 
+# Source ROS in every interactive shell (fixes the docker exec problem)
+RUN echo "source /opt/ros/jazzy/setup.bash" >> /root/.bashrc \
+ && echo "[ -f /root/ros2_ws/install/setup.bash ] && source /root/ros2_ws/install/setup.bash" >> /root/.bashrc
+ 
+WORKDIR /root/ros2_ws
+CMD ["bash"]

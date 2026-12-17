@@ -1,0 +1,40 @@
+parent_frame: camera_optical_frame
+smoothing_alpha: 0.6
+camera: {device: 0, width: 640, height: 480, fps: 15, calib_file: /root/ros2_ws/src/pde3802_pose/config/calib.npz}
+aruco:
+  enabled: true
+  dictionary: DICT_5X5_100
+  marker_length_m: 0.063
+  markers: {0: tagged_laptop, 1: tagged_book}
+keypoint_model:
+  enabled: true
+  path: /root/ros2_ws/src/pde3802_pose/models/best_ncnn_model
+  imgsz: 416
+  conf: 0.3
+  kpt_conf: 0.3
+  max_reproj_px: 15.0
+  objects:
+    bag:
+      frame: bag
+      points:
+      - [0.0, 0.0, 0.0]
+      - [0.31, 0.0, 0.0]
+      - [0.0, 0.0, 0.45]
+      - [0.31, 0.0, 0.45]
+      - [0.155, 0.09, 0.52]
+    bottle:
+      frame: bottle
+      points:
+      - [0.0, 0.0, 0.0]
+      - [0.085, 0.0, 0.0]
+      - [0.008, 0.0, 0.265]
+      - [0.077, 0.0, 0.265]
+      - [0.0425, 0.0425, 0.315]
+    phone:
+      frame: phone
+      points:
+      - [0.0, 0.0, 0.0]
+      - [0.1467, 0.0, 0.0]
+      - [0.1467, 0.0715, 0.0]
+      - [0.0, 0.0715, 0.0]
+      - [0.0, 0.0715, 0.00765]
